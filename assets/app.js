@@ -2,7 +2,7 @@
   const config = window.NEXUS_DOWNLOADS || {};
 
   // --- Version, liens de téléchargement (config.js = source unique) ---
-  document.querySelectorAll('[data-version]').forEach((el) => { el.textContent = config.version || '2.14.0'; });
+  document.querySelectorAll('[data-version]').forEach((el) => { el.textContent = config.version || '2.14.1'; });
   const safeHttpUrl = (value) => {
     try {
       const url = new URL(value, window.location.href);
